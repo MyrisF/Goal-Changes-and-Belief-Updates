@@ -4,9 +4,9 @@
 
 Select a scene to compare two camera views, slow down the action and inspect key moments.
 
-| [Pan](https://myrisf.github.io/Goal-Changes-and-Belief-Updates/#pan) | [Spice jars](https://myrisf.github.io/Goal-Changes-and-Belief-Updates/#spice) | [Chopsticks](https://myrisf.github.io/Goal-Changes-and-Belief-Updates/#sticks) |
+| [Pan](https://myrisf.github.io/Goal-Changes-and-Belief-Updates/pan.html) | [Spice jars](https://myrisf.github.io/Goal-Changes-and-Belief-Updates/spice-jars.html) | [Chopsticks](https://myrisf.github.io/Goal-Changes-and-Belief-Updates/chopsticks.html) |
 | :--- | :--- | :--- |
-| [![Pan — dual camera views](case5.jpg)](https://myrisf.github.io/Goal-Changes-and-Belief-Updates/#pan) | [![Spice jars — dual camera views](case12.jpg)](https://myrisf.github.io/Goal-Changes-and-Belief-Updates/#spice) | [![Chopsticks — dual camera views](case15.jpg)](https://myrisf.github.io/Goal-Changes-and-Belief-Updates/#sticks) |
+| [![Pan — dual camera views](case5.jpg)](https://myrisf.github.io/Goal-Changes-and-Belief-Updates/pan.html) | [![Spice jars — dual camera views](case12.jpg)](https://myrisf.github.io/Goal-Changes-and-Belief-Updates/spice-jars.html) | [![Chopsticks — dual camera views](case15.jpg)](https://myrisf.github.io/Goal-Changes-and-Belief-Updates/chopsticks.html) |
 | Did the hand move before the gesture? | Is it still the same hand? | Was there an earlier target? |
 
 ## What can a reach tell us?
